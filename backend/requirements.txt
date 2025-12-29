@@ -1,0 +1,7 @@
+transformers
+torch
+sentencepiece
+langdetect
+fastapi
+uvicorn
+pydantic
